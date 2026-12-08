@@ -97,44 +97,52 @@ _Responsibilities_
 - [Website](https://blog.isaacdefrain.com)
 - [Source code](https://github.com/Isaac-DeFrain/blog)
 
-<img src="https://opengraph.githubassets.com/db691db55e63442d0338dc2e8c9e7bb3c25ee9633c73d51ace347627ac54899f/Isaac-DeFrain/blog" width="50%" alt="Blog" />
+<img src="https://opengraph.githubassets.com/74b2b67d68405f835fd513031c9c4c4aa1a6adbb180f7f34b855377ea900bcb9/Isaac-DeFrain/blog" width="50%" alt="Blog" />
 
-### Learn Lean
+### learn-Lean
 
 > Follow me as I learn lean 4.
 
 - [Source code](https://github.com/Isaac-DeFrain/learn-lean)
 
-<img src="https://opengraph.githubassets.com/20d39e4c76d63f343dcb308a95b2ae47a0c09ed0f6b50f87098b5e1855b109ee/Isaac-DeFrain/learn-lean" width="50%" alt="Learn Lean" />
+<img src="https://opengraph.githubassets.com/5ce8b8f6a3a233fd9966fb6f27bb44aaee355e575ef0f03811ace090d65ddeb9/Isaac-DeFrain/learn-lean" width="50%" alt="learn-Lean" />
 
 ### Fun with TLA+
 
 - [Source code](https://github.com/Isaac-DeFrain/TLAplusFun)
 
-<img src="https://opengraph.githubassets.com/2ca5916a3fae52453a73e28b1e7d185b0676eb0b16bdcae608c838d114de7e7b/Isaac-DeFrain/TLAplusFun" width="50%" alt="Fun with TLA+" />
+<img src="https://opengraph.githubassets.com/9ee5552f5a61a50684bb99e3bf6688cf6e8e2bf3fc492bae5effd119d27fd98e/Isaac-DeFrain/TLAplusFun" width="50%" alt="Fun with TLA+" />
 
-### Pinnochio
+### zk-circuits
 
-- [Source code](https://github.com/Isaac-DeFrain/pinocchio)
+> Zero-knowledge circuits and utilities
 
-<img src="https://opengraph.githubassets.com/496a0f1d98ffb757921ab91d16f1dd88f1857fe4415ffb742a2afaaadfc5d4f0/Isaac-DeFrain/pinocchio" width="50%" alt="Pinnochio" />
+- [Source code](https://github.com/Isaac-DeFrain/zk-circuits)
 
-### GitHub reporting
+<img src="https://opengraph.githubassets.com/7e887aef2ec99ac4f54e1cc7d593935210859d2c04cbbe8d43b0566470b47fc6/Isaac-DeFrain/zk-circuits" width="50%" alt="zk-circuits" />
 
-- [Source code](https://github.com/Isaac-DeFrain/github-reporting-py)
+### simple-compiler
 
-<img src="https://opengraph.githubassets.com/e2effba13c9fab7869d5129bdc841eeb6ad54fd57edba3497c8fc947bc3dadb5/Isaac-DeFrain/github-reporting-py" width="50%" alt="GitHub reporting" />
+> Compiler for simple TinyL language
 
-### Model-based trace checking
+- [Source code](https://github.com/Isaac-DeFrain/simple-compiler)
+
+<img src="https://opengraph.githubassets.com/8b53e0c85603b4c47920b152ffdf48c5307b1d4c08920103e53e4f6ef9b49ca3/Isaac-DeFrain/simple-compiler" width="50%" alt="simple-compiler" />
+
+### model-based-trace-checking
+
+> Check conformance of code to spec.
 
 - [Source code](https://github.com/Isaac-DeFrain/model-based-trace-checking)
 
-<img src="https://opengraph.githubassets.com/db137336e64b07c4e95f9dc91214e576887d27867462253a09e0750273523baa/Isaac-DeFrain/model-based-trace-checking" width="50%" alt="Model-based trace checking" />
+<img src="https://opengraph.githubassets.com/db137336e64b07c4e95f9dc91214e576887d27867462253a09e0750273523baa/Isaac-DeFrain/model-based-trace-checking" width="50%" alt="model-based-trace-checking" />
 
-### BFT specs
+### bft-specs
+
+> TLA+ specs for Byzantine fault tolerant algorithms
 
 - [Source code](https://github.com/Isaac-DeFrain/bft-specs)
 
-<img src="https://opengraph.githubassets.com/b054559eae40d64fdde71de6a1be8ef1365f9940b726474a83cfe42eec45afdb/Isaac-DeFrain/bft-specs" width="50%" alt="BFT specs" />
+<img src="https://opengraph.githubassets.com/b054559eae40d64fdde71de6a1be8ef1365f9940b726474a83cfe42eec45afdb/Isaac-DeFrain/bft-specs" width="50%" alt="bft-specs" />
 
 <!-- personal-projects:end -->
