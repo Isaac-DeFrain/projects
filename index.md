@@ -90,28 +90,30 @@ _Responsibilities_
 
 <img src="https://opengraph.githubassets.com/38ccbfd8eedbc6401b04d1128142b6db305359e907988c3e2b5c90e74d1bae91/Isaac-DeFrain/scotus-helper" width="50%" alt="SCOTUS helper" />
 
-### Blog
+### blog
 
 > I deploy this app via GitHub Pages as my personal blog.
 
 - [Website](https://blog.isaacdefrain.com)
 - [Source code](https://github.com/Isaac-DeFrain/blog)
 
-<img src="https://opengraph.githubassets.com/74b2b67d68405f835fd513031c9c4c4aa1a6adbb180f7f34b855377ea900bcb9/Isaac-DeFrain/blog" width="50%" alt="Blog" />
+<img src="https://opengraph.githubassets.com/74b2b67d68405f835fd513031c9c4c4aa1a6adbb180f7f34b855377ea900bcb9/Isaac-DeFrain/blog" width="50%" alt="blog" />
 
-### learn-Lean
+### learn-lean
 
 > Follow me as I learn lean 4.
 
 - [Source code](https://github.com/Isaac-DeFrain/learn-lean)
 
-<img src="https://opengraph.githubassets.com/5ce8b8f6a3a233fd9966fb6f27bb44aaee355e575ef0f03811ace090d65ddeb9/Isaac-DeFrain/learn-lean" width="50%" alt="learn-Lean" />
+<img src="https://opengraph.githubassets.com/5ce8b8f6a3a233fd9966fb6f27bb44aaee355e575ef0f03811ace090d65ddeb9/Isaac-DeFrain/learn-lean" width="50%" alt="learn-lean" />
 
-### Fun with TLA+
+### TLAplusFun
+
+> Fun with TLA+
 
 - [Source code](https://github.com/Isaac-DeFrain/TLAplusFun)
 
-<img src="https://opengraph.githubassets.com/9ee5552f5a61a50684bb99e3bf6688cf6e8e2bf3fc492bae5effd119d27fd98e/Isaac-DeFrain/TLAplusFun" width="50%" alt="Fun with TLA+" />
+<img src="https://opengraph.githubassets.com/9ee5552f5a61a50684bb99e3bf6688cf6e8e2bf3fc492bae5effd119d27fd98e/Isaac-DeFrain/TLAplusFun" width="50%" alt="TLAplusFun" />
 
 ### zk-circuits
 
